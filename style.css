@@ -1,33 +1,42 @@
-.box{
-    width:200px;
-    height:200px;
-    background-color:yellow;
-}
 body{
-    background-color:black;
+    margin:0;
+    height:100vh;
 }
-@keyframes move{
+
+.dvd{
+    width:100px;
+    height:50px;
+    background:red;
+    color:white;
+
+    animation:dvd 5s infinite linear;
+}
+
+@keyframes dvd{
 
     0%{
-        transform:translateX(0);
-        background-color:yellow;
+        transform:translate(0,0);
+        background:red;
     }
-    50%{
-        transform:translateX(500px);
-             background-color:rgb(129, 14, 14);
-    }
-    100%{
-      transform:translateX(1000px);
-      background-color:blueviolet;
-    }
-}
-.box{
-    animation-name:move;
-    animation-duration:2s;
-    animation-delay:2s;
-    animation-timing-function:linear;
-    animation-iteration-count:infinite;
-    animation-direction: normal;
-}
 
-    
+    25%{
+        transform:translate(600px,0);
+        background:blue;
+    }
+
+    50%{
+        transform:translate(600px,400px);
+        background:green;
+    }
+
+    75%{
+        transform:translate(0,400px);
+        background:yellow;
+    }
+
+    100%{
+        transform:translate(0,0);
+        background:red;
+    }
+
+}
