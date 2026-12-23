@@ -1,86 +1,42 @@
 body{
-    font-family:Arial, Helvetica, sans-serif;
-    background-color:white;
-    display:flex;
-    align-items:center;
-    justify-content:left;
-    flex-direction:center;
-    margin:0px;
+    margin:0;
     height:100vh;
 }
-.productcard{
-    background-color:white;
-    box-shadow:0px 10px 20px;
-     width:300px;
-    border:none;
-    border-radius:15px;
-    position:relative;
-    overflow:hidden;
-}
-.productimage{
-     width:100%;
-    height:200px;
-    object-fit:cover;
 
-}
-.productinfo{
-    padding:20px;
-}
-.ProductTitle{
-     margin:0 5px;
-    font-size:20px;
-    font-weight:bold;
-    color:#34495e;
-   
-
-}
-.price{
-    color:red;
-     margin:0 5px;
-    font-size:18px;
-    font-weight:bold;
-    margin-bottom:10px;
-}
-.description{
-    font-size:14px;
-    line-height:1.5;
-   
-    color: #34495e;
-}
-.discountTag{
-    background-color:rgb(137, 10, 10);
+.dvd{
+    width:100px;
+    height:50px;
+    background:red;
     color:white;
-    position:absolute;
-     top:15px;
-    right:-30px;
-      padding:8px 30px;
-    font-weight:bold;
-    box-shadow:0 2px 4px rgba(0,0,0,0.2); 
-    font-size:14px;
-    transform:rotate(45deg);
-}
-.btn-add-to-cart{
-   display:flex;
-    justify-content:center;
-    align-items:center; 
-    width:100%;
-    background-color:#3498db;
-    border:none;
-    color:white;
-    padding:12px 0;
-    font-weight:bold;
-    cursor:pointer;
-    box-shadow:0 2px 4px rgba(0,0,0,0.3);
-    border-radius:6px;
-    transition: 0.3s;
-}
-.btn-add-to-cart:hover{
-    transform:scale(1.03);
-}
-.productcard{
-    transition:0.3s;
+
+    animation:dvd 5s infinite linear;
 }
 
-.productcard:hover{
-    transform:translateY(-5px);
+@keyframes dvd{
+
+    0%{
+        transform:translate(0,0);
+        background:red;
+    }
+
+    25%{
+        transform:translate(600px,0);
+        background:blue;
+    }
+
+    50%{
+        transform:translate(600px,400px);
+        background:green;
+    }
+
+    75%{
+        transform:translate(0,400px);
+        background:yellow;
+    }
+
+    100%{
+        transform:translate(0,0);
+        background:red;
+    }
+
 }
