@@ -1,61 +1,26 @@
-/* Variables */
-:root{
-    --primary-color:#3498db;
-    --secondary-color:#2ecc71;
-    --accent-color:#e74c3c;
-    --text-color:#34495e;
-    --bg-color:#ecf0f1;
-    --white:#ffffff;
-}
-*{
-    margin:0px;
-    padding:0px;
-   
-}
 body{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color:var(--text-color);
-    line-height: 1.6;
-    background-color: var(--bg-color);
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+    margin:0;
+    padding:20px;
 }
 .container{
-    max-width: 1200px;
-  
-    margin:0 auto;
-    padding:0 20px;
+    border:2px solid black;
+    padding:20px;
+    height:200px;
+    position:relative;
 }
-header{
-    background-color:var(--white);
-    box-shadow: 0px 2px 10px rgba(0, 0,0,0.1);
-   
+.box{
+    width:100px;
+    height:100px;
+    background-color:blue;
+    color:white;    
 }
-nav{
-    display:flex;
-    justify-content:space-between;
-    align-items: center;
-    padding:20px 0;
-}
-.logo{
-    font-size:24px;
-    font-weight:bold;
-    color:var(--primary-color);
-}
-.nav-links{
-    display:flex;
-    list-style:none;
-}
-.nav-links li{
-    margin-left:30px;
-}
-.nav-links a{
-    text-decoration:none;
-    color:var(--text-color);
-    font-weight:500;
-}
-.nav-links a:hover{
-color:var(--primary-color);
-}
-.hero{
-    background:linear-gradient(135deg ,rgba(75,123,236,0.5)
-    rgba(67,206,162,0.7)),url()
+/*.static{
+    position:static; 
+}*/
+.absolute{
+    position:absolute;
+    top:0px;
+    left:0px;
 }
