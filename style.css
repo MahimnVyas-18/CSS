@@ -1,26 +1,25 @@
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    line-height:1.6;
-    margin:0;
+/*button:hover{
     padding:20px;
-}
-.container{
-    border:2px solid black;
-    padding:20px;
-    height:200px;
-    position:relative;
-}
-.box{
-    width:100px;
-    height:100px;
-    background-color:blue;
-    color:white;    
-}
-/*.static{
-    position:static; 
+    background-color: black;
+  color:white;
+  border-radius:10px;
+  font-size:20px;
 }*/
-.absolute{
-    position:absolute;
-    top:0px;
-    left:0px;
+input:focus{
+    background-color: black;
+    color:white;
+    border:none;
+    outline:none;
+}
+a:visited{
+    color:purple;
+}
+.btn{
+    padding:5px;
+    background-color:grey;
+    color:white;
+}
+.btn:active{
+    background-color:white;
+    color:black;
 }
